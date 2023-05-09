@@ -15,6 +15,7 @@ Staat | hoher Einfluss | hohes Interesse | Steuerzahlungen / Patienteninformatio
 # User Stories
 
 * **User Story Primary Cause:**
+
 As a user i want to add documents so i can find them when i need them.
 
 Acceptance Critera:
@@ -23,6 +24,7 @@ Notification after the document has been uploaded successfully.
 
 
 * **User Story Primary Cause:**
+
 As a user i want to have a search function so that I can find my documents.
 
 Acceptance Critera:
@@ -31,6 +33,7 @@ A searchbar where I can type in my search-request.
 
 
 * **User Story Primary Cause:**
+
 As a user i want to create an account so that i can manage my documents.
 
 Acceptance Critera:
