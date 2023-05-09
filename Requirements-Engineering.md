@@ -8,6 +8,9 @@ Staat | hoher Einfluss | hohes Interesse | Steuerzahlungen / Patienteninformatio
 
 # Use Case Diagramm
 
+![image](https://github.com/Oliver-Par/Software-Engineering/assets/121613852/a9d461bd-c7a2-46ca-a64b-23bba7dbee6f)
+
+
 # Detailiertes Use Case
 
 # Auflistung wichtigster Qualitätsanforderungen
