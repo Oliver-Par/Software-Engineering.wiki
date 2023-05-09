@@ -21,6 +21,13 @@ All common data-types should be able to be added.
 All common data-types should be able to be opened.
 The information should be accessed in a couple of minutes.
 
+
+# Primary Usecases
+
+![image](https://github.com/Oliver-Par/Software-Engineering/assets/121613852/206f55fb-e0a3-4c8d-93ed-a719491d4aa9)
+
+
+
 # User Stories
 
 * **User Story Primary Cause "Add document" :**
