@@ -11,6 +11,12 @@ Staat | hoher Einfluss | hohes Interesse | Steuerzahlungen / Patienteninformatio
 # Detailiertes Use Case
 
 # Auflistung wichtigster Qualitätsanforderungen
+The App shall be easy to use.
+The App should be working 99.99% of the time.
+The App should not be using a classic database System.
+All common data-types should be able to be added.
+All common data-types should be able to be opened.
+The information should be accessed in a couple of minutes.
 
 # User Stories
 
