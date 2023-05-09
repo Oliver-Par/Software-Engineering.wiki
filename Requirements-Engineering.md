@@ -11,3 +11,28 @@ Staat | hoher Einfluss | hohes Interesse | Steuerzahlungen / Patienteninformatio
 # Detailiertes Use Case
 
 # Auflistung wichtigster Qualitätsanforderungen
+
+# User Stories
+
+User Story Primary Cause:
+As a user i want to add documents so i can find them when i need them.
+
+Acceptance Critera:
+A upload button is needed to make sure the document is being uploaded.
+Notification after the document has been uploaded successfully.
+
+
+User Story Primary Cause:
+As a user i want to have a search function so that I can find my documents.
+
+Acceptance Critera:
+Keywords to search for.
+A searchbar where I can type in my search-request.
+
+
+User Story Primary Cause:
+As a user i want to create an account so that i can manage my documents.
+
+Acceptance Critera:
+Personal data of the user is saved.
+The user can now upload documents.
