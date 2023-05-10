@@ -23,6 +23,8 @@ The information should be accessed in a couple of minutes.
 
 # Primary Usecases
 
+Primary Usecase "Datei öffnen":
+
 | Name | #3 Datei öffnen |
 |------|----------------|
 | Goal | Öffnet ein Dokument mit dem jeweiligen Programm und zeigt dieses an. |
@@ -35,6 +37,21 @@ The information should be accessed in a couple of minutes.
 | Extensions | 2.1 Es gibt kein Programm mit der die Datei geöffnet werden kann. 2.1.1 System Benachrichtigt User, dass Datei nicht geöffnet werden konnte. |
 | Sub-Variations | 2 Das System hat mehrere Programme mit der eine Datei geöffnet werden kann. Dem Benutzer wird eine Liste von Prgrammen angezeigt mit der die Datei geöffnet werden kann. |
 | Related Informations | Alle Dokumente sollten mit einem Programm vom System geöffnet werden können. Performance Requirement  Das System soll die Datei in weniger als 5 Sekunden öffnen. |
+
+Primary Usecase "Datei suchen":
+
+| Name               | #2 Suche Dokumente                                                                                                      |
+|--------------------|---------------------------------------------------------------------------------------------------------------------------|
+| Goal               | User findet das Dokument, welches er sucht.                                                                                |
+| Actors             | User: Der Benutzer des Computers. System: Das Programm „Docfinder“.                                                       |
+| Preconditions     | Das Programm ist vollständig installiert. Der User ist registriert und angemeldet.                                        |
+| Success End        | Condition Dem User wird das Dokument welches er gesucht hat angezeigt.                                                    |
+| Failed End         | Condition Das System zeigt keine Dokumente an und benachrichtigt den User, dass die Keywords auf kein Dokument zutreffen. |
+| Trigger            | Der User benutzt die Suchleiste.                                                                                           |
+| Main Success       | Scenario 1. Der User klickt auf die Suchleiste. 2. Das System erwartet jetzt eine Eingabe. 3. Der User gibt Keywords ein die zu seinem gesuchten Dokument passen. 4. Das System gibt, wenn vorhanden, passende Dokumente aus die zu den Keywords passen. 5. Der User wählt das gesuchte Dokument aus. |
+| Extensions         | 3.1 Der User kann ein oder mehrere Keywords eingeben. (weitermachen mit Schritt 4.) 5.1 Der User kann zusätzliche Keywords eingeben um die Suche einzugrenzen. 5.1.1 Das System grenzt die Suche ein und gibt erneut zutreffende Dokumente aus wo beide Keywords passen. |
+| Sub-Variations     | 4. Das System gibt alle Dokumente aus, wenn kein Keyword eingegeben wird. 5. Der User kann mehrere Dokumente auswählen.  |
+| Related Information | Performance Requirement: Das System soll die Suche innerhalb von 2 Minuten abgeschlossen haben.                           |
 
 
 
