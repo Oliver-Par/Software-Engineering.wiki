@@ -57,6 +57,27 @@ Primary Usecase "Datei löschen":
 | Sub-Variations | 1 Der User kann mehrere Dokumente zum Löschen auswählen. |
 | Related Informations | Quality Requirement: Das System soll das Dokument rückstandslos vom gesamten System löschen. |
 
+<html>
+<body>
+<!--StartFragment-->
+
+Name | #1 Füge Dokumente hinzu
+-- | --
+Goal | Das vom User ausgewählte Dokument wird im System hinzugefügt.
+Actors | User: Der Benutzer des Computers. System: Das Programm „Docfinder“.
+Preconditions | Das Programm ist vollständig installiert. Der User ist registriert und angemeldet. Ein Dokument ist digital auf dem Computer vorhanden.
+Success End Condition | Das Dokument liegt im System mit den angegebenen Keywords. Eine Benachrichtigung wird vom System ausgegeben, dass das Dokument erfolgreich angelegt wurde.
+Failed End Condition | Das System legt kein Dokument an und keine Keyword-Formular. Des Weiteren benachrichtigt das System den User, dass das Anlegen des Dokuments erfolglos war.
+Trigger | Der User benutzt den „Dokument anlegen“ Button.
+Main Success Scenario | 1. Der User klickt auf „Dokument anlegen“. 2. Das System erwartet jetzt, dass ein Dokument ausgesucht werden soll. 3. Der User sucht ein Dokument aus durchs Anklicken, welches angelegt werden soll. 4. Das System erstellt ein Formular, in dem der User zugehörige Keywords dem Dokument hinzufügen kann. 5. Der User gibt beliebig viele Keywords hinzu, die von einem „;“ geteilt werden. 6. Der User klickt auf „Fertig“, wenn er mit seiner Eingabe zufrieden ist. 7. Das System legt das Dokument mit dem dazugehörigen Formular im System ab. Und benachrichtigt den User, dass das Anlegen erfolgreich war.
+Extensions | 5.1 Der User kann auch keine Keywords hinzufügen. 5.1.1 Das System gibt dem Dokument den Titel als Keyword. (weitermachen mit Schritt 6.) 7.1 Das System kann die Dokumente nicht anlegen, da das Dokument geöffnet ist. 7.1.1 Das System informiert den User, dass das Anlegen nicht stattfinden kann, da das Dokument geöffnet ist.
+Sub-Variations | 3. Der User sucht ein Dokument per Drag and Drop aus.
+Related Information | Performance Requirement: Das System soll das Anlegen innerhalb von 2 Minuten abgeschlossen haben. Das System soll dem User immer eine Information schicken, warum das Anlegen nicht erfolgreich war.
+
+<!--EndFragment-->
+</body>
+</html>
+
 
 
 # Auflistung wichtigster Qualitätsanforderungen
