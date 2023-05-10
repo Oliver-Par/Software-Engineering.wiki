@@ -10,6 +10,7 @@
 | Krankenhäuser | niedrige Einfluss | niedriges Interesse | monitor | Von Vorteil wenn Patienten alle wichtige Informationen schnell bereitstellen können |
 
 
+
 # Use Case Diagramm
 
 ![image](https://github.com/Oliver-Par/Software-Engineering/assets/101823821/a9afa066-460a-4758-9f1e-45194270ad09)
