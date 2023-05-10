@@ -10,7 +10,7 @@ Staat | hoher Einfluss | hohes Interesse | Steuerzahlungen / Patienteninformatio
 
 ![image](https://github.com/Oliver-Par/Software-Engineering/assets/101823821/a9afa066-460a-4758-9f1e-45194270ad09)
 
-# Detailiertes Primary Use Case
+# Detailed Primary Use Case
 
 Primary Usecase "Datei suchen":
 
