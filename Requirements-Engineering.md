@@ -10,33 +10,7 @@ Staat | hoher Einfluss | hohes Interesse | Steuerzahlungen / Patienteninformatio
 
 ![image](https://github.com/Oliver-Par/Software-Engineering/assets/101823821/a9afa066-460a-4758-9f1e-45194270ad09)
 
-# Detailiertes Use Case
-
-# Auflistung wichtigster Qualitätsanforderungen
-The App shall be easy to use.
-The App should be working 99.99% of the time.
-The App should not be using a classic database System.
-All common data-types should be able to be added.
-All common data-types should be able to be opened.
-The information should be accessed in a couple of minutes.
-
-
-# Primary Usecases
-
-Primary Usecase "Datei öffnen":
-
-| Name | #3 Datei öffnen |
-|------|----------------|
-| Goal | Öffnet ein Dokument mit dem jeweiligen Programm und zeigt dieses an. |
-| Actors | User: Der Benutzer des Computers. System: Das Programm „DocFinder“. |
-| Preconditions | Der User ist registriert und angemeldet und es gibt eine Datei die geöffnet werden soll. |
-| Success End Condition | Das Dokument wird auf dem Bildschirm ausgegeben. |
-| Failed End Condition | Der User bekommt eine Benachrichtigung, warum das Dokument nicht geöffnet werden konnte. |
-| Trigger | Der User klickt auf das zu öffnende Dokument. |
-| Main Success Scenario | 1. Der User klickt auf die Datei, die geöffnet werden soll. 2. Das System öffnet die Datei mit dem passenden Programm. 3. Das System zeigt die Datei auf dem Bildschirm an. |
-| Extensions | 2.1 Es gibt kein Programm mit der die Datei geöffnet werden kann. 2.1.1 System Benachrichtigt User, dass Datei nicht geöffnet werden konnte. |
-| Sub-Variations | 2 Das System hat mehrere Programme mit der eine Datei geöffnet werden kann. Dem Benutzer wird eine Liste von Prgrammen angezeigt mit der die Datei geöffnet werden kann. |
-| Related Informations | Alle Dokumente sollten mit einem Programm vom System geöffnet werden können. Performance Requirement  Das System soll die Datei in weniger als 5 Sekunden öffnen. |
+# Detailiertes Primary Use Case
 
 Primary Usecase "Datei suchen":
 
@@ -53,6 +27,29 @@ Primary Usecase "Datei suchen":
 | Sub-Variations     | 4. Das System gibt alle Dokumente aus, wenn kein Keyword eingegeben wird. 5. Der User kann mehrere Dokumente auswählen.  |
 | Related Information | Performance Requirement: Das System soll die Suche innerhalb von 2 Minuten abgeschlossen haben.                           |
 
+Primary Usecase "Datei öffnen":
+
+| Name | #3 Datei öffnen |
+|------|----------------|
+| Goal | Öffnet ein Dokument mit dem jeweiligen Programm und zeigt dieses an. |
+| Actors | User: Der Benutzer des Computers. System: Das Programm „DocFinder“. |
+| Preconditions | Der User ist registriert und angemeldet und es gibt eine Datei die geöffnet werden soll. |
+| Success End Condition | Das Dokument wird auf dem Bildschirm ausgegeben. |
+| Failed End Condition | Der User bekommt eine Benachrichtigung, warum das Dokument nicht geöffnet werden konnte. |
+| Trigger | Der User klickt auf das zu öffnende Dokument. |
+| Main Success Scenario | 1. Der User klickt auf die Datei, die geöffnet werden soll. 2. Das System öffnet die Datei mit dem passenden Programm. 3. Das System zeigt die Datei auf dem Bildschirm an. |
+| Extensions | 2.1 Es gibt kein Programm mit der die Datei geöffnet werden kann. 2.1.1 System Benachrichtigt User, dass Datei nicht geöffnet werden konnte. |
+| Sub-Variations | 2 Das System hat mehrere Programme mit der eine Datei geöffnet werden kann. Dem Benutzer wird eine Liste von Prgrammen angezeigt mit der die Datei geöffnet werden kann. |
+| Related Informations | Alle Dokumente sollten mit einem Programm vom System geöffnet werden können. Performance Requirement  Das System soll die Datei in weniger als 5 Sekunden öffnen. |
+
+
+# Auflistung wichtigster Qualitätsanforderungen
+The App shall be easy to use.
+The App should be working 99.99% of the time.
+The App should not be using a classic database System.
+All common data-types should be able to be added.
+All common data-types should be able to be opened.
+The information should be accessed in a couple of minutes.
 
 
 
