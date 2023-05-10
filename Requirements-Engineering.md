@@ -96,7 +96,7 @@ The information should be accessed in a couple of minutes.
 
 As a user i want to add documents so i can find them when i need them.
 
-Acceptance Critera:
+Acceptance Criteria:
 A upload button is needed to make sure the document is being uploaded.
 Notification after the document has been uploaded successfully.
 
@@ -105,7 +105,7 @@ Notification after the document has been uploaded successfully.
 
 As a user i want to have a search function so that I can find my documents.
 
-Acceptance Critera:
+Acceptance Criteria:
 Keywords to search for.
 A searchbar where I can type in my search-request.
 
@@ -114,6 +114,6 @@ A searchbar where I can type in my search-request.
 
 As a user i want to create an account so that i can manage my documents.
 
-Acceptance Critera:
+Acceptance Criteria:
 Personal data of the user is saved.
 The user can now upload documents.
