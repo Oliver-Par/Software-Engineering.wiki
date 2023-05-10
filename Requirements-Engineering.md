@@ -34,8 +34,7 @@ The information should be accessed in a couple of minutes.
 | Main Success Scenario | 1. Der User klickt auf die Datei, die geöffnet werden soll. 2. Das System öffnet die Datei mit dem passenden Programm. 3. Das System zeigt die Datei auf dem Bildschirm an. |
 | Extensions | 2.1 Es gibt kein Programm mit der die Datei geöffnet werden kann. 2.1.1 System Benachrichtigt User, dass Datei nicht geöffnet werden konnte. |
 | Sub-Variations | 2 Das System hat mehrere Programme mit der eine Datei geöffnet werden kann. Dem Benutzer wird eine Liste von Prgrammen angezeigt mit der die Datei geöffnet werden kann. |
-| Related Informations | Alle Dokumente sollten mit einem Programm vom System geöffnet werden können. 
- Performance Requirement  Das System soll die Datei in weniger als 5 Sekunden öffnen. |
+| Related Informations | Alle Dokumente sollten mit einem Programm vom System geöffnet werden können. Performance Requirement  Das System soll die Datei in weniger als 5 Sekunden öffnen. |
 
 
 
