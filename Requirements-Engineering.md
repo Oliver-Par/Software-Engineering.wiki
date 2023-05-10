@@ -42,6 +42,22 @@ Primary Usecase "Datei öffnen":
 | Sub-Variations | 2 Das System hat mehrere Programme mit der eine Datei geöffnet werden kann. Dem Benutzer wird eine Liste von Prgrammen angezeigt mit der die Datei geöffnet werden kann. |
 | Related Informations | Alle Dokumente sollten mit einem Programm vom System geöffnet werden können. Performance Requirement  Das System soll die Datei in weniger als 5 Sekunden öffnen. |
 
+Primary Usecase "Datei löschen":
+
+| Name | #4 Datei löschen |
+| --- | --- |
+| Goal | Löscht ein Dokument, welches nichtmehr gespeichert werden soll. |
+| Actors | User: Der Benutzer des Computers. System: Das Programm „DocFinder“. |
+| Preconditions | Der User ist registriert und angemeldet und es gibt eine Datei die gelöscht werden soll. |
+| Success End Condition | Das Dokument wird gelöscht. |
+| Failed End Condition | Der User bekommt eine Benachrichtigung, dass das Dokument nicht gelöscht werden konnte. |
+| Trigger | Der User klickt auf den Löschbutton. |
+| Main Success Scenario | 1. Der User klickt auf die Datei, die gelöscht werden soll. 2. Der User klickt auf den Löschbutton. 3. Das System fragt nach einer Bestätigung, ob die Datei wirklich gelöscht werden soll. 4. Der User bestätigt den Löschvorgang. 5. Das System entfernt das Dokument aus dem System. |
+| Extensions | 4.1 Der User verweigert den Löschvorgang. 4.1.1 Das System bricht den Löschvorgang ab und benachrichtigt den User, dass der Löschvorgang abgebrochen wurde. 5.1 Das Dokument kann nicht gelöscht werden. 5.1.1 System Benachrichtigt User, dass Datei nicht gelöscht werden konnte. |
+| Sub-Variations | 1 Der User kann mehrere Dokumente zum Löschen auswählen. |
+| Related Informations | Quality Requirement: Das System soll das Dokument rückstandslos vom gesamten System löschen. |
+
+
 
 # Auflistung wichtigster Qualitätsanforderungen
 The App shall be easy to use.
