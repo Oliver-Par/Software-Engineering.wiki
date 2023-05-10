@@ -23,7 +23,20 @@ The information should be accessed in a couple of minutes.
 
 # Primary Usecases
 
-![image](https://github.com/Oliver-Par/Software-Engineering/assets/121613852/206f55fb-e0a3-4c8d-93ed-a719491d4aa9)
+| Name | #3 Datei öffnen |
+|------|----------------|
+| Goal | Öffnet ein Dokument mit dem jeweiligen Programm und zeigt dieses an. |
+| Actors | User: Der Benutzer des Computers. System: Das Programm „DocFinder“. |
+| Preconditions | Der User ist registriert und angemeldet und es gibt eine Datei die geöffnet werden soll. |
+| Success End Condition | Das Dokument wird auf dem Bildschirm ausgegeben. |
+| Failed End Condition | Der User bekommt eine Benachrichtigung, warum das Dokument nicht geöffnet werden konnte. |
+| Trigger | Der User klickt auf das zu öffnende Dokument. |
+| Main Success Scenario | 1. Der User klickt auf die Datei, die geöffnet werden soll. 2. Das System öffnet die Datei mit dem passenden Programm. 3. Das System zeigt die Datei auf dem Bildschirm an. |
+| Extensions | 2.1 Es gibt kein Programm mit der die Datei geöffnet werden kann. 2.1.1 System Benachrichtigt User, dass Datei nicht geöffnet werden konnte. |
+| Sub-Variations | 2 Das System hat mehrere Programme mit der eine Datei geöffnet werden kann. Dem Benutzer wird eine Liste von Prgrammen angezeigt mit der die Datei geöffnet werden kann. |
+| Related Informations | Alle Dokumente sollten mit einem Programm vom System geöffnet werden können. 
+ Performance Requirement  Das System soll die Datei in weniger als 5 Sekunden öffnen. |
+
 
 
 
