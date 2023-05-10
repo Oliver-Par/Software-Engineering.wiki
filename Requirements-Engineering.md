@@ -10,6 +10,8 @@ Staat | hoher Einfluss | hohes Interesse | Steuerzahlungen / Patienteninformatio
 
 ![image](https://github.com/Oliver-Par/Software-Engineering/assets/121613852/a9d461bd-c7a2-46ca-a64b-23bba7dbee6f)
 
+![image](https://github.com/Oliver-Par/Software-Engineering/assets/101823821/34ae4a9f-77ab-4602-b453-33065820664c)
+
 
 # Detailiertes Use Case
 
