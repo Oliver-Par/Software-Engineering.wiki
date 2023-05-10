@@ -11,7 +11,7 @@ Staat | hoher Einfluss | hohes Interesse | Steuerzahlungen / Patienteninformatio
 ![image](https://github.com/Oliver-Par/Software-Engineering/assets/101823821/a9afa066-460a-4758-9f1e-45194270ad09)
 
 # Detailed Primary Use Case
-**Primary Usecase "Füge Dokumente hinzu":
+* Primary Usecase "Füge Dokumente hinzu":
 <html>
 <body>
 <!--StartFragment-->
@@ -34,7 +34,7 @@ Related Information | Performance Requirement: Das System soll das Anlegen inner
 </html>
 
 
-Primary Usecase "Datei suchen":
+* Primary Usecase "Datei suchen":
 
 | Name               | #2 Suche Dokumente                                                                                                      |
 |--------------------|---------------------------------------------------------------------------------------------------------------------------|
@@ -49,7 +49,7 @@ Primary Usecase "Datei suchen":
 | Sub-Variations     | 4. Das System gibt alle Dokumente aus, wenn kein Keyword eingegeben wird.<br> 5. Der User kann mehrere Dokumente auswählen.  |
 | Related Information | Performance Requirement: Das System soll die Suche innerhalb von 2 Minuten abgeschlossen haben.                           |
 
-Primary Usecase "Datei öffnen":
+* Primary Usecase "Datei öffnen":
 
 | Name | #3 Datei öffnen |
 |------|----------------|
@@ -64,7 +64,7 @@ Primary Usecase "Datei öffnen":
 | Sub-Variations | 2. Das System hat mehrere Programme mit der eine Datei geöffnet werden kann. Dem Benutzer wird eine Liste von Prgrammen angezeigt mit der die Datei geöffnet werden kann. |
 | Related Informations | Alle Dokumente sollten mit einem Programm vom System geöffnet werden können. Performance Requirement  Das System soll die Datei in weniger als 5 Sekunden öffnen. |
 
-Primary Usecase "Datei löschen":
+* Primary Usecase "Datei löschen":
 
 | Name | #4 Datei löschen |
 | --- | --- |
