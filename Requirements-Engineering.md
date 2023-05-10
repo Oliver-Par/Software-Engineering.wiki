@@ -1,11 +1,13 @@
 # Stake Holder Analyse 
-| Gruppe | Einfluss | Interesse | Anforderungen |
+| Gruppe | Einfluss | Interesse | Kategorie | Anforderungen |
 | --- | --- | --- | --- |
+| Product Owner | hoher Einfluss | hohes Interesse | Anforderungen |
 | Patienten | hoher Einfluss | hohes Interesse | Alle Informationen sollen in einem Programm aufgelistet sein / Auf die Informationen sollte schnell zugegriffen werden / Dateien können eingescannt werden bzw. digitale Dateien hinzufügen / Mit Hilfe von Schlagwörtern kann gesucht werden (sinnvolle Struktur) / der PC soll automatisch das passende Programm nutzen um die Datei zu öffnen |
 | Ärzte | hoher Einfluss | niedriges Interesse | --- |
 | IT-Team | hoher Einfluss | mittleres Interesse | Daten sollen in keinem "klassischen" Datenbanksystem gespeichert werden / Eingescannte Dateien sollen als PDF gespeichert werden |
-| Staat | hoher Einfluss | hohes Interesse | Steuerzahlungen / Patienteninformationen sollen sicher gespeichert sein |
-
+| Regulierungsbehörden| hoher Einfluss | hohes Interesse | Patienteninformationen sollen sicher gespeichert sein |
+| Investoren | hoher Einfluss | niedriges Interesse |
+| Krankenhäuser | niedrige Einfluss | niedriges Interesse |
 
 # Use Case Diagramm
 
