@@ -1,13 +1,14 @@
 # Stake Holder Analyse 
 | Gruppe | Einfluss | Interesse | Kategorie | Anforderungen |
-| --- | --- | --- | --- |
-| Product Owner | hoher Einfluss | hohes Interesse | Anforderungen |
-| Patienten | hoher Einfluss | hohes Interesse | Alle Informationen sollen in einem Programm aufgelistet sein / Auf die Informationen sollte schnell zugegriffen werden / Dateien können eingescannt werden bzw. digitale Dateien hinzufügen / Mit Hilfe von Schlagwörtern kann gesucht werden (sinnvolle Struktur) / der PC soll automatisch das passende Programm nutzen um die Datei zu öffnen |
-| Ärzte | hoher Einfluss | niedriges Interesse | --- |
-| IT-Team | hoher Einfluss | mittleres Interesse | Daten sollen in keinem "klassischen" Datenbanksystem gespeichert werden / Eingescannte Dateien sollen als PDF gespeichert werden |
-| Regulierungsbehörden| hoher Einfluss | hohes Interesse | Patienteninformationen sollen sicher gespeichert sein |
-| Investoren | hoher Einfluss | niedriges Interesse |
-| Krankenhäuser | niedrige Einfluss | niedriges Interesse |
+| --- | --- | --- | --- | --- |
+| Product Owner | hoher Einfluss | hohes Interesse | manage closely | Programm soll den Anforderungen entsprechen|
+| Patienten | niedriger Einfluss | hohes Interesse | keep informed | Alle Informationen sollen in einem Programm aufgelistet sein / Auf die Informationen sollte schnell zugegriffen werden / Dateien können eingescannt werden bzw. digitale Dateien hinzufügen / Mit Hilfe von Schlagwörtern kann gesucht werden (sinnvolle Struktur) / Der PC soll automatisch das passende Programm nutzen um die Datei zu öffnen |
+| Ärzte | niedriger Einfluss | niedriges Interesse | monitor | stellen die Dokumente zur Verfügung und würden gerne die Dokumente nicht extra anpassen müssen fürs S |
+| IT-Team | hoher Einfluss | mittleres Interesse | manage closely | Daten sollen in keinem "klassischen" Datenbanksystem gespeichert werden / Eingescannte Dateien sollen als PDF gespeichert werden |
+| Regulierungsbehörden| hoher Einfluss | niedriges Interesse | keep satisfied | Patienteninformationen sollen sicher gespeichert sein |
+| Investoren | hoher Einfluss | niedriges Interesse | keep satisfied | Wollen, dass das Produkt erfolgreich wird und gut ankommt |
+| Krankenhäuser | niedrige Einfluss | niedriges Interesse | monitor | Von Vorteil wenn Patienten alle wichtige Informationen schnell bereitstellen können |
+
 
 # Use Case Diagramm
 
