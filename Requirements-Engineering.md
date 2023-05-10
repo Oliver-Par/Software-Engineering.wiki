@@ -82,13 +82,7 @@ Related Information | Performance Requirement: Das System soll das Anlegen inner
 
 
 # Auflistung wichtigster Qualitätsanforderungen
-The App shall be easy to use.
-The App should be working 99.99% of the time.
-The App should not be using a classic database System.
-All common data-types should be able to be added.
-All common data-types should be able to be opened.
-The information should be accessed in a couple of minutes.
-
+Die App soll einfach zu bedienen sein. Die App sollte zu 99,99 % der Zeit funktionieren. Die App sollte kein klassisches Datenbanksystem verwenden. Alle gängigen Datentypen sollten hinzugefügt werden können. Alle gängigen Datentypen sollten geöffnet werden können. Der Zugriff auf die Informationen sollte in wenigen Minuten erfolgen.
 
 
 # User Stories
