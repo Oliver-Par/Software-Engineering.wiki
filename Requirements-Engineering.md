@@ -119,7 +119,7 @@ The user can now upload documents.
 * **User Story Primary Cause "Delete documents" :**
 
 
-As a user, I want to delete documents that are no longer needed or have been created or saved in error.
+As a user, I want to delete documents that are no longer needed or have been saved in error.
 
 Acceptance Criteria:
 A delete button is needed to ensure that the document is deleted.
