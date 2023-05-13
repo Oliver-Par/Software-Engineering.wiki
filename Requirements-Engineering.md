@@ -117,7 +117,7 @@ Acceptance Criteria:
 Personal data of the user is saved.
 The user can now upload documents.
 
-* **User Story Primary Cause "Register account" :**
+* **User Story Primary Cause "Delete documents" :**
 
 
 As a user, I want to delete documents that are no longer needed or have been created or saved in error.
