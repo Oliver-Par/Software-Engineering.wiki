@@ -3,7 +3,7 @@
 | --- | --- | --- | --- | --- |
 | Product Owner | hoher Einfluss | hohes Interesse | manage closely | Programm soll die Anforderungen der Stakeholder erfüllen
 | Patienten | niedriger Einfluss | hohes Interesse | keep informed | Alle Informationen sollen in einem Programm aufgelistet sein / Auf die Informationen sollte schnell zugegriffen werden / Dateien können eingescannt werden bzw. digitale Dateien hinzufügen / Mit Hilfe von Schlagwörtern kann gesucht werden (sinnvolle Struktur) / Der PC soll automatisch das passende Programm nutzen um die Datei zu öffnen |
-| Ärzte | niedriger Einfluss | niedriges Interesse | monitor | stellen die Dokumente zur Verfügung und würden gerne die Dokumente nicht extra anpassen müssen fürs S |
+| Ärzte | niedriger Einfluss | niedriges Interesse | monitor | Dokumente sollen ohne Anpassung an den Patienten übergeben werden können |
 | IT-Team | hoher Einfluss | mittleres Interesse | manage closely | Daten sollen in keinem "klassischen" Datenbanksystem gespeichert werden / Eingescannte Dateien sollen als PDF gespeichert werden |
 | Regulierungsbehörden| hoher Einfluss | niedriges Interesse | keep satisfied | Patienteninformationen sollen sicher gespeichert sein |
 | Investoren | hoher Einfluss | niedriges Interesse | keep satisfied | Wollen, dass das Produkt erfolgreich wird und gut ankommt |
