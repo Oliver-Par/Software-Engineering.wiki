@@ -116,3 +116,12 @@ As a user i want to create an account so that i can manage my documents.
 Acceptance Criteria:
 Personal data of the user is saved.
 The user can now upload documents.
+
+* **User Story Primary Cause "Register account" :**
+
+
+As a user, I want to delete documents that are no longer needed or have been created or saved in error.
+
+Acceptance Criteria:
+A delete button is needed to ensure that the document is deleted.
+Notification after the document has been successfully deleted.
