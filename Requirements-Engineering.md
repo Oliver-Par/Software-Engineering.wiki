@@ -25,7 +25,7 @@ Name | #1 Füge Dokumente hinzu
 Goal | Das vom User ausgewählte Dokument wird im System hinzugefügt.
 Actors | User: Der Benutzer des Computers. System: Das Programm „Docfinder“.
 Preconditions | Das Programm ist vollständig installiert. Der User ist registriert und angemeldet. Ein Dokument ist digital auf dem Computer vorhanden.
-Success End Condition | Das Dokument liegt im System mit den angegebenen Keywords. Eine Benachrichtigung wird vom System ausgegeben, dass das Dokument erfolgreich angelegt wurde.
+Success End Condition | Das Dokument ist mit den angegebenen Keywords im System gespeichert. Eine Benachrichtigung wird vom System ausgegeben, dass das Dokument erfolgreich angelegt wurde.
 Failed End Condition | Das System legt kein Dokument an und keine Keyword-Formular. Des Weiteren benachrichtigt das System den User, dass das Anlegen des Dokuments erfolglos war.
 Trigger | Der User benutzt den „Dokument anlegen“ Button.
 Main Success Scenario | 1. Der User klickt auf „Dokument anlegen“.<br> 2. Das System erwartet jetzt, dass ein Dokument ausgesucht werden soll.<br> 3. Der User sucht ein Dokument aus durchs Anklicken, welches angelegt werden soll.<br> 4. Das System erstellt ein Formular, in dem der User zugehörige Keywords dem Dokument hinzufügen kann.<br> 5. Der User gibt beliebig viele Keywords hinzu, die von einem „;“ geteilt werden.<br> 6. Der User klickt auf „Fertig“, wenn er mit seiner Eingabe zufrieden ist.<br> 7. Das System legt das Dokument mit dem dazugehörigen Formular im System ab. Und benachrichtigt den User, dass das Anlegen erfolgreich war.
