@@ -50,7 +50,7 @@ Related Information | Performance Requirement: Das System soll das Anlegen inner
 | Trigger            | Der User benutzt die Suchleiste.                                                                                           |
 | Main Success Scenario| 1. Der User klickt auf die Suchleiste.<br> 2. Das System erwartet eine Eingabe.<br> 3. Der User gibt Keywords ein, die zu seinem gesuchten Dokument passen.<br> 4. Das System gibt, wenn vorhanden, passende Dokumente aus, die zu den Keywords passen.<br> 5. Der User wählt das gesuchte Dokument aus. |
 | Extensions         | 3.1 Der User kann ein oder mehrere Keywords eingeben. (weitermachen mit Schritt 4.)<br> 5.1 Der User kann zusätzliche Keywords eingeben um die Suche einzugrenzen.<br> 5.1.1 Das System grenzt die Suche ein und gibt erneut zutreffende Dokumente aus, zu denen beide Keywords passen.|
-| Sub-Variations     | 4. Das System gibt alle Dokumente aus, wenn kein Keyword eingegeben wird.<br> 5. Der User kann mehrere Dokumente auswählen.  |
+| Sub-Variations     | 4. Das System gibt alle Dokumente aus, wenn kein Keyword eingegeben wird.<br> 5. Der User kann mehrere Dokumente auswählen. (Dieser Punkt wird gestrichen) |
 | Related Information | Performance Requirement: Das System soll die Suche innerhalb von 2 Minuten abgeschlossen haben.                           |
 
 * Primary Usecase "Datei öffnen":
