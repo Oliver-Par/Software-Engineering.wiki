@@ -2,8 +2,7 @@ Welcome to the Software-Engineering wiki!
 
 System-Tests:
 
-[Part_3_Testing_1.xlsx](https://github.com/Oliver-Par/Software-Engineering/files/11875096/Part_3_Testing_1.xlsx)
-
+[Part_3_Testing_1.xlsx](https://github.com/Oliver-Par/Software-Engineering/files/12130946/Part_3_Testing_1.xlsx)
 
 Präsentation: 
 # Detailed Primary Use Case
