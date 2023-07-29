@@ -44,10 +44,10 @@ Related Information | Performance Requirement: Das System soll das Anlegen inner
 |--------------------|---------------------------------------------------------------------------------------------------------------------------|
 | Goal               | User findet das Dokument, welches er sucht.                                                                                |
 | Actors             | User: Der Benutzer des Computers. System: Das Programm „Docfinder“.                                                       |
-| Preconditions     | Das Programm ist vollständig installiert. Der User ist registriert und angemeldet.                                        |
+| Preconditions     | Das Programm ist vollständig installiert. Der User ist registriert und angemeldet. **!!!Keine Registrierung und Anmeldung notwendig!!!**                                         |
 | Success End Condition | Dem User wird das Dokument welches er gesucht hat angezeigt.                                                    |
 | Failed End Condition | Das System zeigt keine Dokumente an und benachrichtigt den User, dass die Keywords auf kein Dokument zutreffen. |
-| Trigger            | Der User benutzt die Suchleiste.                                                                                           |
+| Trigger            | Der User benutzt die Suchleiste. **!!!Der Benutzer tippt 1 in die Konsole um das Dokument zu suchen!!!**                                                                            |
 | Main Success Scenario| 1. Der User klickt auf die Suchleiste.<br> 2. Das System erwartet eine Eingabe.<br> 3. Der User gibt Keywords ein, die zu seinem gesuchten Dokument passen.<br> 4. Das System gibt, wenn vorhanden, passende Dokumente aus, die zu den Keywords passen.<br> 5. Der User wählt das gesuchte Dokument aus. |
 | Extensions         | 3.1 Der User kann ein oder mehrere Keywords eingeben. (weitermachen mit Schritt 4.)<br> 5.1 Der User kann zusätzliche Keywords eingeben um die Suche einzugrenzen.<br> 5.1.1 Das System grenzt die Suche ein und gibt erneut zutreffende Dokumente aus, zu denen beide Keywords passen.|
 | Sub-Variations     | 4. Das System gibt alle Dokumente aus, wenn kein Keyword eingegeben wird.<br> 5. Der User kann mehrere Dokumente auswählen. (Dieser Punkt wird gestrichen) |
