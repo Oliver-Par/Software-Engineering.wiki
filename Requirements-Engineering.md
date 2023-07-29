@@ -74,13 +74,13 @@ Related Information | Performance Requirement: Das System soll das Anlegen inner
 | --- | --- |
 | Goal | Löscht ein Dokument, welches nicht mehr gespeichert werden soll. |
 | Actors | User: Der Benutzer des Computers. System: Das Programm „DocFinder“. |
-| Preconditions | Der User ist registriert und angemeldet und es gibt eine Datei die gelöscht werden soll. |
+| Preconditions | Der User ist registriert und angemeldet und es gibt eine Datei die gelöscht werden soll. **!!!Keine Registrierung und Anmeldung notwendig!!!** |
 | Success End Condition | Das Dokument wird aus dem System gelöscht. |
-| Failed End Condition | Der User bekommt eine Benachrichtigung, dass das Dokument nicht gelöscht werden konnte. |
-| Trigger | Der User klickt auf den "Dokument löschen"-Button. |
-| Main Success Scenario | 1. Der User klickt auf die Datei, die gelöscht werden soll.<br> 2. Der User klickt auf den "Dokument löschen"-Button.<br> 3. Das System fragt nach einer Bestätigung, ob die Datei wirklich gelöscht werden soll.<br> 4. Der User bestätigt den Löschvorgang.<br> 5. Das System entfernt das Dokument aus dem System. |
-| Extensions | 4.1 Der User verweigert den Löschvorgang.<br> 4.1.1 Das System bricht den Löschvorgang ab und benachrichtigt den User, dass der Löschvorgang abgebrochen wurde.<br> 5.1 Das Dokument kann nicht gelöscht werden.<br> 5.1.1 Das System benachrichtigt den User, dass die Datei nicht gelöscht werden konnte. |
-| Sub-Variations | 1: Der User kann mehrere Dokumente zum Löschen auswählen. |
+| Failed End Condition | Der User bekommt eine Benachrichtigung, dass das Dokument nicht gelöscht werden konnte. **!!!Datei wird nicht gelöscht!!!** |
+| Trigger | Der User klickt auf den "Dokument löschen"-Button. **!!!Der User tippt in der Konsole die 4**!!! |
+| Main Success Scenario | 1. Der User klickt auf die Datei, die gelöscht werden soll. **!!!1. Der User tippt in der Konsole die 4!!!**<br> 2. Der User klickt auf den "Dokument löschen"-Button. **!!!2. Das System verlangt die Nummer des Dokuments, das gelöscht werden soll!!!** <br> 3. Das System fragt nach einer Bestätigung, ob die Datei wirklich gelöscht werden soll.<br> 4. Der User bestätigt den Löschvorgang.<br> 5. Das System entfernt das Dokument aus dem System. **!!!Das System gibt dem User eine Benachrichtigung aus, dass das Dokument erfolgreich aus dem System gelöscht wurde!!!** |
+| Extensions | 4.1 Der User verweigert den Löschvorgang.<br> 4.1.1 Das System bricht den Löschvorgang ab und benachrichtigt den User, dass der Löschvorgang abgebrochen wurde.<br> 5.1 Das Dokument kann nicht gelöscht werden. **!!!5.1 User gibt Zahl an welches nicht im Wertebereich liegt**!!!<br> 5.1.1 Das System benachrichtigt den User, dass die Datei nicht gelöscht werden konnte. **!!!Nutzer wird aufgefordert eine neue Zahl einzugeben!!!** |
+| Sub-Variations | 1: Der User kann mehrere Dokumente zum Löschen auswählen. **!!!Der User kann maximal nur ein Dokument gleichzeitig löschen!!!** |
 | Related Information | Quality Requirement: Das System soll das Dokument rückstandslos vom gesamten System löschen. |
 
 
