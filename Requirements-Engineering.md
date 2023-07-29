@@ -47,10 +47,10 @@ Related Information | Performance Requirement: Das System soll das Anlegen inner
 | Preconditions     | Das Programm ist vollständig installiert. Der User ist registriert und angemeldet. **!!!Keine Registrierung und Anmeldung notwendig!!!**                                         |
 | Success End Condition | Dem User wird das Dokument welches er gesucht hat angezeigt.                                                    |
 | Failed End Condition | Das System zeigt keine Dokumente an und benachrichtigt den User, dass die Keywords auf kein Dokument zutreffen. |
-| Trigger            | Der User benutzt die Suchleiste. **!!!Der Benutzer tippt 1 in die Konsole um das Dokument zu suchen!!!**                                                                            |
-| Main Success Scenario| 1. Der User klickt auf die Suchleiste.<br> 2. Das System erwartet eine Eingabe.<br> 3. Der User gibt Keywords ein, die zu seinem gesuchten Dokument passen.<br> 4. Das System gibt, wenn vorhanden, passende Dokumente aus, die zu den Keywords passen.<br> 5. Der User wählt das gesuchte Dokument aus. |
-| Extensions         | 3.1 Der User kann ein oder mehrere Keywords eingeben. (weitermachen mit Schritt 4.)<br> 5.1 Der User kann zusätzliche Keywords eingeben um die Suche einzugrenzen.<br> 5.1.1 Das System grenzt die Suche ein und gibt erneut zutreffende Dokumente aus, zu denen beide Keywords passen.|
-| Sub-Variations     | 4. Das System gibt alle Dokumente aus, wenn kein Keyword eingegeben wird.<br> 5. Der User kann mehrere Dokumente auswählen. (Dieser Punkt wird gestrichen) |
+| Trigger            | Der User benutzt die Suchleiste. **!!!Der Benutzer tippt 1 in die Konsole um das Dokument zu suchen!!!**                                                  |
+| Main Success Scenario| 1. Der User klickt auf die Suchleiste. **!!!Der User tippt die 1 in der Konsole!!!** <br> 2. Das System erwartet eine Eingabe.<br> 3. Der User gibt Keywords ein, die zu seinem gesuchten Dokument passen.<br> 4. Das System gibt, wenn vorhanden, passende Dokumente aus, die zu den Keywords passen.<br> 5. Der User wählt das gesuchte Dokument aus. **!!!wurde gestrichen, nicht notwendig!!!** |
+| Extensions         | 3.1 Der User kann ein oder mehrere Keywords eingeben. (weitermachen mit Schritt 4.)<br> 5.1 Der User kann zusätzliche Keywords eingeben um die Suche einzugrenzen. **!!!Nicht implementiert!!!** <br> 5.1.1 Das System grenzt die Suche ein und gibt erneut zutreffende Dokumente aus, zu denen beide Keywords passen.|
+| Sub-Variations     | 4. Das System gibt alle Dokumente aus, wenn kein Keyword eingegeben wird.<br> 5. Der User kann mehrere Dokumente auswählen. **!!!Dieser Punkt wird gestrichen!!!** |
 | Related Information | Performance Requirement: Das System soll die Suche innerhalb von 2 Minuten abgeschlossen haben.                           |
 
 * Primary Usecase "Datei öffnen":
@@ -59,13 +59,13 @@ Related Information | Performance Requirement: Das System soll das Anlegen inner
 |------|----------------|
 | Goal | Öffnet ein Dokument mit dem jeweiligen Programm und zeigt dieses an. |
 | Actors | User: Der Benutzer des Computers. System: Das Programm „DocFinder“. |
-| Preconditions | Der User ist registriert und angemeldet und es gibt eine Datei die geöffnet werden soll. |
+| Preconditions | Der User ist registriert und angemeldet und es gibt eine Datei die geöffnet werden soll. **!!!Keine Registrierung und Anmeldung notwendig!!!** |
 | Success End Condition | Das Dokument wird auf dem Bildschirm ausgegeben. |
 | Failed End Condition | Der User bekommt eine Benachrichtigung, warum das Dokument nicht geöffnet werden konnte. |
-| Trigger | Der User klickt auf das zu öffnende Dokument. |
-| Main Success Scenario | 1. Der User klickt auf die Datei, die geöffnet werden soll.<br> 2. Das System öffnet die Datei mit dem passenden Programm.<br> 3. Das System zeigt die Datei auf dem Bildschirm an. |
-| Extensions | 2.1 Das System hat keine Datei die den Anforderungen entspricht (hier wurde was geändert). <br> 2.1.1 Das System benachrichtigt den User, dass die Datei nicht geöffnet werden konnte. |
-| Sub-Variations | 2. Das System hat mehrere Programme mit der eine Datei geöffnet werden kann. Dem Benutzer wird eine Liste von Programmen angezeigt mit der die Datei geöffnet werden kann. |
+| Trigger | Der User klickt auf das zu öffnende Dokument. **!!!Der User tippt in der Konsole auf die 2!!!** |
+| Main Success Scenario | 1. Der User klickt auf die Datei, die geöffnet werden soll. **!!!Der User tippt in der Konsole auf die 2!!!** <br> 2. Das System öffnet die Datei mit dem passenden Programm. **!!!2. Der User muss den Namen vom Dokument eingeben!!!** <br> 3. Das System zeigt die Datei auf dem Bildschirm an. |
+| Extensions | 2.1 Das System hat keine Datei die den Anforderungen entspricht **!!!hier wurde was verändert!!!**. <br> 2.1.1 Das System benachrichtigt den User, dass die Datei nicht geöffnet werden konnte. |
+| Sub-Variations | 2. Das System hat mehrere Programme mit der eine Datei geöffnet werden kann. Dem Benutzer wird eine Liste von Programmen angezeigt mit der die Datei geöffnet werden kann. **!!!Dem User wird keine Liste angezeigt**!!! |
 | Related Information| Alle Dokumente sollten mit einem Programm vom System geöffnet werden können. Performance Requirement  Das System soll die Datei in weniger als 5 Sekunden öffnen. |
 
 * Primary Usecase "Datei löschen":
